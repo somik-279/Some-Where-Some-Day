@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wishlist | Somewhere Someday</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="wrap">
+    <nav><strong>Somewhere Someday</strong><a href="index.html">Back to explore</a></nav>
+    <h1>Your wishlist</h1>
+  </header>
+  <main class="wrap">
+    <div id="saved-grid" class="grid"></div>
+    <p id="no-saved" class="empty" hidden>Your wishlist is empty. Pick a suggestion below.</p>
+    <h2>You might also like</h2>
+    <div id="suggest-grid" class="grid"></div>
+    <p id="no-suggest" class="empty" hidden>You have saved or visited every place.</p>
+  </main>
+  <div class="toolbar">
+    <a href="index.html">Explore</a>
+    <a href="wishlist.html">Wishlist (<span id="count">0</span>)</a>
+    <a href="index.html#blog">Blog</a>
+    <a href="index.html#visited">Visited (<span id="visited-count">0</span>)</a>
+    <a href="index.html#plan">Trip planner</a>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Somewhere Someday</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="wrap">
+    <nav>
+      <strong>Somewhere Someday</strong>
+    </nav>
+    <h1>Where will you go, someday?</h1>
+    <p>Browse places worth dreaming about and save the ones you want to visit.</p>
+  </header>
+
+  <main class="wrap">
+    <section aria-label="Explore destinations">
+      <div class="controls">
+        <input id="search" type="search" placeholder="Search by destination name" aria-label="Search by destination name">
+        <select id="sort" aria-label="Sort destinations">
+          <option value="default">Featured</option>
+          <option value="az">A to Z</option>
+        </select>
+      </div>
+      <div id="filters" class="filters"></div>
+      <div id="grid" class="grid"></div>
+      <p id="no-results" class="empty" hidden>No destinations match. Try another name or choose All.</p>
+    </section>
+
+    <section id="visited">
+      <h2>Places you have visited</h2>
+      <div id="visited-grid" class="grid"></div>
+      <p id="no-visited" class="empty">No visits yet. Use “Mark visited” on any place.</p>
+    </section>
+
+    <section id="blog">
+      <h2>Traveller blogs and reviews</h2>
+      <form id="post-form">
+        <input id="author" placeholder="Your name" aria-label="Your name" maxlength="40" required>
+        <select id="post-place" aria-label="Place"></select>
+        <select id="rating" aria-label="Rating"><option value="5">★★★★★</option><option value="4">★★★★</option><option value="3">★★★</option><option value="2">★★</option><option value="1">★</option></select>
+        <textarea id="story" placeholder="Share your story or review" aria-label="Your story or review" rows="4" maxlength="1000" required></textarea>
+        <button>Publish</button>
+      </form>
+      <div id="posts"></div>
+    </section>
+  </main>
+
+  <footer class="wrap">Photos from Unsplash. Your wishlist stays in this browser.</footer>
+  <div class="toolbar">
+    <a href="wishlist.html">Wishlist (<span id="count">0</span>)</a>
+    <a href="#blog">Blog</a>
+    <a href="#visited">Visited (<span id="visited-count">0</span>)</a>
+    <button type="button" id="open-planner">Trip planner</button>
+  </div>
+
+  <dialog id="planner" aria-labelledby="planner-title">
+    <h2 id="planner-title">Budget trip planner</h2>
+    <form id="plan-form">
+      <label>Total budget per person (₹) <input id="budget" type="number" min="1000" step="1000" value="150000" required></label>
+      <label>Number of days <input id="days" type="number" min="1" max="30" value="5" required></label>
+      <label>Type of place <select id="interest"></select></label>
+      <button>Plan my trip</button>
+    </form>
+    <div id="plan-result" aria-live="polite"></div>
+    <p class="empty">Rough sample costs from India, not live prices.</p>
+    <form method="dialog"><button>Close</button></form>
+  </dialog>
+  <script src="planner.js"></script>
+  <script src="script.js"></script>
+  <script src="blog.js"></script>
+</body>
+</html>
