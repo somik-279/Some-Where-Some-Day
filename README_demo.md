@@ -28,3 +28,8 @@ We can also provide complimentary lodging for frequent visiters.
 
 https://github.com/somik-279/Some-Where-Some-Day/blob/main/budgetPlanner.png
 
+
+Now furter description about my codes and features is giver in other readme file
+
+https://github.com/somik-279/Some-Where-Some-Day/blob/main/somewhere-someday/README.md
+
